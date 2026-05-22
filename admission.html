@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission - Sun Rise Computer Institute</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav">
+      <a class="brand" href="index.html" aria-label="Sun Rise Computer Institute" title="Sun Rise Computer Institute"><span class="brand-mark">SR</span><span class="brand-name">SRCI</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a class="active" href="admission.html">Admission</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('assets/gallery-real-demo-lab.jpg');">
+      <div class="hero-inner">
+        <h1>Admission Open</h1>
+        <p>Join a practical computer course and start learning from basics.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Admission Form</h2>
+        <form class="form card" data-form>
+          <label>Full Name <input type="text" name="name" required></label>
+          <label>Father's Name <input type="text" name="father" required></label>
+          <label>Email Address <input type="email" name="email" required></label>
+          <label>Phone Number <input type="tel" name="phone" required></label>
+          <label>10th Roll Number <input type="text" name="roll" required></label>
+          <label>10th Marks (%) <input type="number" name="marks" min="0" max="100" required></label>
+          <label>Select Course
+            <select name="course" required>
+              <option value="">Choose course</option>
+              <option>O Level</option>
+              <option>CCC</option>
+              <option>ADCA</option>
+              <option>DCA</option>
+              <option>Tally + GST</option>
+              <option>Web Designing</option>
+            </select>
+          </label>
+          <label>Address <textarea name="address" required></textarea></label>
+          <input type="submit" value="Submit Application">
+          <div class="message">Application submitted successfully.</div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2 class="section-title">Important Notices</h2>
+        <ul class="notice-list">
+          <li>Bring Aadhaar card, photo, and previous qualification details for admission.</li>
+          <li>Morning, afternoon, and evening batches are available.</li>
+          <li>Practical files and project guidance will be provided during the course.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span data-year></span> Sun Rise Computer Institute. All Rights Reserved.</p>
+    <div class="social"><a href="#">f</a><a href="#">in</a><a href="#">x</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
